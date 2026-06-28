@@ -1,0 +1,99 @@
+.verify-layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #0f0f0f;
+  font-family: Inter, sans-serif;
+}
+
+.verify-card {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 16px;
+  padding: 36px 32px;
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.verify-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #e0e0e0;
+  margin: 0 0 4px;
+}
+
+.verify-input {
+  padding: 10px 16px;
+  border-radius: 20px;
+  border: 1px solid #333;
+  background: #252525;
+  color: #e0e0e0;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.15s;
+}
+
+.verify-input:focus {
+  border-color: #4a90e2;
+}
+
+.verify-input::placeholder {
+  color: #555;
+}
+
+.verify-btn {
+  padding: 10px 22px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #4a90e2, #7b52e8);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: opacity 0.15s;
+}
+
+.verify-btn:hover {
+  opacity: 0.85;
+}
+
+.verify-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.verify-message {
+  font-size: 13px;
+  color: #888;
+  margin: 0;
+}
+
+.verify-error {
+  font-size: 13px;
+  color: #e05555;
+  margin: 0;
+}
+
+.resend-timer {
+  font-size: 13px;
+  color: #555;
+  margin: 0;
+}
+
+.resend-btn {
+  background: none;
+  border: none;
+  color: #4a90e2;
+  cursor: pointer;
+  font-size: 13px;
+  padding: 0;
+  text-decoration: underline;
+}
+
+.resend-btn:hover {
+  color: #7b52e8;
+}
